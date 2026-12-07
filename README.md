@@ -1,5 +1,10 @@
 <h1 align="center">Retrilz's Dotfiles</h1>
 
+> [!IMPORTANT]
+> **Archived:** I switched to Niri back in September (~14.09.26), so these configs are no longer maintained and this repository is being archived.
+>
+> I'll upload my Niri configs someday – whenever I have nothing else to do 😇.
+
 <table align="center">
    <tr>
       <td colspan="3" align="center">
@@ -240,7 +245,7 @@ Dynamic tiling Wayland compositor.
 
 | Keys                                                      | Action                              |
 | :-------------------------------------------------------- | :---------------------------------- |
-| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd>                           | Close active window                 |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd>        | Close active window                 |
 | <kbd>F11</kbd>                                            | Fullscreen                          |
 | <kbd>Super</kbd> + <kbd>A</kbd>                           | Maximize active window              |
 | <kbd>Super</kbd> + <kbd>F</kbd>                           | Toggle window to "float" mode       |
